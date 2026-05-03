@@ -1,0 +1,10 @@
+{
+  "git": {
+    "deploymentEnabled": {
+      "main": true
+    }
+  },
+  "buildCommand": "cd apps/media && npm install && npm run build",
+  "outputDirectory": "apps/media/dist",
+  "installCommand": "npm install --prefix apps/media"
+}
