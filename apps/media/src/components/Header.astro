@@ -1,0 +1,42 @@
+---
+---
+
+<header class="border-b border-gray-200 bg-white">
+  <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+    <a href="/" class="flex items-center gap-2">
+      <span class="text-xl font-bold text-indigo-600">SideHasu</span>
+      <span class="hidden text-sm text-gray-500 sm:inline">| 副業ハック</span>
+    </a>
+
+    <nav class="hidden items-center gap-8 md:flex">
+      <a href="/" class="text-sm font-medium text-gray-700 hover:text-indigo-600">ホーム</a>
+      <a href="/blog" class="text-sm font-medium text-gray-700 hover:text-indigo-600">記事一覧</a>
+      <a href="/category/ranking" class="text-sm font-medium text-gray-700 hover:text-indigo-600">ランキング</a>
+      <a href="/about" class="text-sm font-medium text-gray-700 hover:text-indigo-600">About</a>
+    </nav>
+
+    <button class="md:hidden" id="menu-btn" aria-label="メニュー">
+      <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="hidden border-t border-gray-200 bg-white md:hidden" id="mobile-menu">
+    <nav class="space-y-1 px-4 py-4">
+      <a href="/" class="block rounded-md px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50">ホーム</a>
+      <a href="/blog" class="block rounded-md px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50">記事一覧</a>
+      <a href="/category/ranking" class="block rounded-md px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50">ランキング</a>
+      <a href="/about" class="block rounded-md px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50">About</a>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  menuBtn?.addEventListener('click', () => {
+    mobileMenu?.classList.toggle('hidden');
+  });
+</script>

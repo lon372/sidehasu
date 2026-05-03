@@ -1,0 +1,63 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<BaseLayout title="SideHasuについて" description="SideHasuの運営者情報とミッション">
+  <Header />
+
+  <article class="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
+    <h1 class="text-3xl font-bold text-gray-900">SideHasuについて</h1>
+
+    <div class="mt-8 prose prose-lg max-w-none">
+      <h2>ミッション</h2>
+      <p>
+        「一人でも稼げる」をもっと身近に。
+      </p>
+      <p>
+        SideHasuは、副業を始めたいけれど何から始めればいいかわからない人のために、<strong>実体験ベース</strong>で情報を発信するメディアです。
+      </p>
+      <p>
+        成功したこと、失敗したこと、すべて隠さず公開します。
+      </p>
+
+      <h2>運営者情報</h2>
+      <table class="not-prose w-full border-collapse border border-gray-200">
+        <tbody>
+          <tr class="border-t border-gray-200">
+            <td class="border border-gray-200 bg-gray-50 px-4 py-2 font-medium">運営者名</td>
+            <td class="border border-gray-200 px-4 py-2">SideHasu編集部</td>
+          </tr>
+          <tr class="border-t border-gray-200">
+            <td class="border border-gray-200 bg-gray-50 px-4 py-2 font-medium">所在地</td>
+            <td class="border border-gray-200 px-4 py-2">東京都</td>
+          </tr>
+          <tr class="border-t border-gray-200">
+            <td class="border border-gray-200 bg-gray-50 px-4 py-2 font-medium">連絡先</td>
+            <td class="border border-gray-200 px-4 py-2">
+              <a href="https://x.com/sidehasu_" class="text-indigo-600 hover:underline">X (Twitter)</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>記事の信頼性</h2>
+      <ul>
+        <li>すべての副業は<strong>実際に試して</strong>から紹介しています</li>
+        <li>稼げた金額・かかった時間も<strong>隠さず公開</strong>します</li>
+        <li>報酬を受け取っている案件には<strong>アフィリエイト表記</strong>をしています</li>
+      </ul>
+
+      <h2>アフィリエイトについて</h2>
+      <p>
+        当サイトではアフィリエイトリンクを使用しています。これは、リンクからサービスに登録・購入いただくと、運営者に報酬が入る仕組みです。<strong>読者様の負担が増えることはありません</strong>。
+      </p>
+      <p>
+        紹介するサービスは、あくまで「実際に使ってみて良いと思ったもの」のみを掲載しています。
+      </p>
+    </div>
+  </article>
+
+  <Footer />
+</BaseLayout>

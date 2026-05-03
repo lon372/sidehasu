@@ -1,0 +1,56 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+
+const allPosts = [
+  {
+    title: '【2026年最新版】初心者が月3万円稼ぐおすすめ副業7選',
+    description: '副業未経験でも始められる、初心者におすすめの副業を厳選して7つ紹介します。',
+    href: '/blog/recommended-side-hustle-2026',
+    pubDate: new Date('2026-05-03'),
+    category: '副業紹介',
+    tags: ['初心者', '副業', 'ランキング'],
+  },
+  {
+    title: 'クラウドワークスで月1万円稼ぐ方法｜未経験からの完全ガイド',
+    description: '日本最大級のクラウドソーシングで、未経験から月1万円を稼ぐ具体的な方法を解説。',
+    href: '/blog/crowdworks-guide',
+    pubDate: new Date('2026-05-02'),
+    category: 'ノウハウ',
+    tags: ['クラウドワークス', '初心者', 'ガイド'],
+  },
+  {
+    title: '【検証】ChatGPT Plusは副業に使えるのか？1ヶ月使ってみた結果',
+    description: '月$20のChatGPT Plusを実際に1ヶ月使い倒して検証しました。',
+    href: '/blog/chatgpt-plus-review',
+    pubDate: new Date('2026-05-01'),
+    category: 'ツールレビュー',
+    tags: ['AI', 'ChatGPT', 'レビュー'],
+  },
+];
+---
+
+<BaseLayout title="記事一覧 | SideHasu" description="SideHasuの全記事一覧。副業・ビジネスの情報を発信中。">
+  <Header />
+
+  <div class="bg-gray-50 py-12">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h1 class="text-3xl font-bold text-gray-900">記事一覧</h1>
+      <p class="mt-2 text-gray-600">全{allPosts.length}件</p>
+    </div>
+  </div>
+
+  <section class="py-12">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {allPosts.map((post) => (
+          <ArticleCard {...post} />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <Footer />
+</BaseLayout>

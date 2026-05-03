@@ -1,0 +1,11 @@
+{
+  "name": "sidehasu-company",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SideHasu - 一人でも稼げる副業メディア",
+  "scripts": {
+    "dev:media": "cd apps/media && npm run dev",
+    "build:media": "cd apps/media && npm run build",
+    "new-post": "cd apps/media && npm run new-post --"
+  }
+}
